@@ -3,8 +3,6 @@ Fuel price prediction
 
 ## Team Members
 - Aarsh Duhlani
-- Teammate 1
-- Teammate 2
 
 ## Description
 .
